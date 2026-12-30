@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local secrets and config
+.env
+*.env
+*.key
+*.pem
+
+# Databases and generated data
+*.db
+*.sqlite3
+db.sqlite3
+
+# Generated sample and output folders
+sample-photos/
+samples/
+organised/
+organized/
+output/
+.photosort-manifest*.json
+photosort-report*.json
+photosort-report*.csv
+
+# Binaries and media produced while trying the tool
+*.bin
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
